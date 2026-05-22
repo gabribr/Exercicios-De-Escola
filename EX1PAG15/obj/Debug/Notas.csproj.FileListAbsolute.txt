@@ -1,0 +1,14 @@
+H:\LogP\PrimeiraEtapa\Exercicios\Notas\bin\Debug\Notas.exe.config
+H:\LogP\PrimeiraEtapa\Exercicios\Notas\bin\Debug\Notas.exe
+H:\LogP\PrimeiraEtapa\Exercicios\Notas\bin\Debug\Notas.pdb
+H:\LogP\PrimeiraEtapa\Exercicios\Notas\obj\Debug\Notas.csproj.AssemblyReference.cache
+H:\LogP\PrimeiraEtapa\Exercicios\Notas\obj\Debug\Notas.csproj.CoreCompileInputs.cache
+H:\LogP\PrimeiraEtapa\Exercicios\Notas\obj\Debug\Notas.exe
+H:\LogP\PrimeiraEtapa\Exercicios\Notas\obj\Debug\Notas.pdb
+H:\LogP\PrimeiraEtapa\Exercicios\EX1PAG15\bin\Debug\Notas.exe.config
+H:\LogP\PrimeiraEtapa\Exercicios\EX1PAG15\bin\Debug\Notas.exe
+H:\LogP\PrimeiraEtapa\Exercicios\EX1PAG15\bin\Debug\Notas.pdb
+H:\LogP\PrimeiraEtapa\Exercicios\EX1PAG15\obj\Debug\Notas.csproj.AssemblyReference.cache
+H:\LogP\PrimeiraEtapa\Exercicios\EX1PAG15\obj\Debug\Notas.csproj.CoreCompileInputs.cache
+H:\LogP\PrimeiraEtapa\Exercicios\EX1PAG15\obj\Debug\Notas.exe
+H:\LogP\PrimeiraEtapa\Exercicios\EX1PAG15\obj\Debug\Notas.pdb

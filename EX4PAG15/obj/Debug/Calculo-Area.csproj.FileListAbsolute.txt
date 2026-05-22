@@ -1,0 +1,7 @@
+H:\LogP\PrimeiraEtapa\Exercicios\Calculo-Area\bin\Debug\Calculo-Area.exe.config
+H:\LogP\PrimeiraEtapa\Exercicios\Calculo-Area\bin\Debug\Calculo-Area.exe
+H:\LogP\PrimeiraEtapa\Exercicios\Calculo-Area\bin\Debug\Calculo-Area.pdb
+H:\LogP\PrimeiraEtapa\Exercicios\Calculo-Area\obj\Debug\Calculo-Area.csproj.AssemblyReference.cache
+H:\LogP\PrimeiraEtapa\Exercicios\Calculo-Area\obj\Debug\Calculo-Area.csproj.CoreCompileInputs.cache
+H:\LogP\PrimeiraEtapa\Exercicios\Calculo-Area\obj\Debug\Calculo-Area.exe
+H:\LogP\PrimeiraEtapa\Exercicios\Calculo-Area\obj\Debug\Calculo-Area.pdb

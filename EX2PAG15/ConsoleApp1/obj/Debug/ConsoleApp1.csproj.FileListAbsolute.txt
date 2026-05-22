@@ -1,0 +1,7 @@
+H:\Visual Studio 2022\Projects\ConsoleApp1\ConsoleApp1\bin\Debug\ConsoleApp1.exe.config
+H:\Visual Studio 2022\Projects\ConsoleApp1\ConsoleApp1\bin\Debug\ConsoleApp1.exe
+H:\Visual Studio 2022\Projects\ConsoleApp1\ConsoleApp1\bin\Debug\ConsoleApp1.pdb
+H:\Visual Studio 2022\Projects\ConsoleApp1\ConsoleApp1\obj\Debug\ConsoleApp1.csproj.AssemblyReference.cache
+H:\Visual Studio 2022\Projects\ConsoleApp1\ConsoleApp1\obj\Debug\ConsoleApp1.csproj.CoreCompileInputs.cache
+H:\Visual Studio 2022\Projects\ConsoleApp1\ConsoleApp1\obj\Debug\ConsoleApp1.exe
+H:\Visual Studio 2022\Projects\ConsoleApp1\ConsoleApp1\obj\Debug\ConsoleApp1.pdb

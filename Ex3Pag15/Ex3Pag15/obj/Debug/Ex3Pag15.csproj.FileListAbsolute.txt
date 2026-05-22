@@ -1,0 +1,7 @@
+H:\LogP\PrimeiraEtapa\Exercicios\Ex3Pag15\Ex3Pag15\bin\Debug\Ex3Pag15.exe.config
+H:\LogP\PrimeiraEtapa\Exercicios\Ex3Pag15\Ex3Pag15\bin\Debug\Ex3Pag15.exe
+H:\LogP\PrimeiraEtapa\Exercicios\Ex3Pag15\Ex3Pag15\bin\Debug\Ex3Pag15.pdb
+H:\LogP\PrimeiraEtapa\Exercicios\Ex3Pag15\Ex3Pag15\obj\Debug\Ex3Pag15.csproj.AssemblyReference.cache
+H:\LogP\PrimeiraEtapa\Exercicios\Ex3Pag15\Ex3Pag15\obj\Debug\Ex3Pag15.csproj.CoreCompileInputs.cache
+H:\LogP\PrimeiraEtapa\Exercicios\Ex3Pag15\Ex3Pag15\obj\Debug\Ex3Pag15.exe
+H:\LogP\PrimeiraEtapa\Exercicios\Ex3Pag15\Ex3Pag15\obj\Debug\Ex3Pag15.pdb
